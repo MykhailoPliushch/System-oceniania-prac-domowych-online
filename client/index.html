@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Homework Grading System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Homework Submission</h1>
+
+  <section>
+    <h2>Submit Homework</h2>
+    <form id="submitForm">
+      <input type="text" id="student_name" placeholder="Your name" required />
+      <textarea id="comment" placeholder="Comment"></textarea>
+      <input type="file" id="file" />
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Teacher Panel</h2>
+    <button id="loadBtn">Load All Homework</button>
+    <div id="list"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
